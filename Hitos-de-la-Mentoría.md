@@ -1,0 +1,25 @@
+- Entrega 6/6 - Práctico de análisis y visualización:
+  - Aprender a descargar precios históricos de activos mediante API
+  - Visualización de precios históricos con gráficos de vela
+  - Calcular retornos diarios y conocer su distribución
+  - Métricas de retorno vs. volatilidad
+- Entrega 4/7 - Práctico de análisis exploratorio y curación de datos:
+  - Origen de los datos -> Muestreo
+  - Búsqueda de “Cisnes Negros”
+  - Comparación de Cierres vs. Cierres Ajustados (dividendos)
+- Entrega 4/7 - Video de presentación del proyecto y dataset
+- Jornada 17/7 - Discusión sobre presentación de proyectos y datasets
+- Entrega 15/8 - Práctico de introducción al aprendizaje automático:
+  - Predicción de precios de acciones mediante métodos de regresión
+  - Etiquetado de movimientos de precios
+  - El pipeline del entrenamiento de modelos de predicción
+- Entrega 12/9 - Práctico aprendizaje supervisado:
+  - Introducción al análisis técnico en finanzas
+  - Entrenamiento de modelos para predicción de precios
+  - Pipeline: Testeo de estrategias de inversión
+- Entrega 2/10 -  Práctico aprendizaje no supervisado:
+  - Separación de acciones por industrias, clustering jerárquico y espectral
+  - Diversificación en inversiones para crear carteras de inversión
+  - Comparación con estrategias estándar
+- Entrega 22/10 - Video de presentación de mentoría
+- Jornadas 12/11 y 13/11 - Presentación de mentorías
